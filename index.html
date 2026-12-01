@@ -35,7 +35,7 @@
       <div class="brand">Ghawi Apps</div>
       <h1>Gestureo Privacy Policy</h1>
       <p>How your information is handled when you use Gestureo on Android.</p>
-      <p class="meta" style="color:#c7d6e8">Effective date: 29 October 2026</p>
+      <p class="meta" style="color:#c7d6e8">Effective date: 1 December 2026</p>
     </header>
     <main>
       <p>This policy applies to <strong>Gestureo</strong> (Android package <code>com.gestureoverlay.app</code>), published by <strong>Ghawi Apps</strong>. Gestureo lets you create drawn gestures, launch app shortcuts and Android actions, and keep Notes and saved values.</p>
@@ -47,7 +47,7 @@
         <li><strong>Gesture and shortcut settings:</strong> your gesture drawings, mapped actions, app selections, shortcut presets and preferences.</li>
         <li><strong>Notes and saved values:</strong> text you type or save, such as notes, names, email addresses, phone numbers, places or other personal details you choose to include.</li>
         <li><strong>Content selected for an action:</strong> details you explicitly select, scan, open or share, including codes, document content, contact details or files when a related feature is used.</li>
-        <li><strong>Access and purchase information:</strong> device-local seven-day trial status and Google Play purchase information needed to recognize lifetime access, such as product ID, purchase token and signed purchase receipt.</li>
+        <li><strong>Access and purchase information:</strong> device-local three-day trial status and Google Play purchase information needed to recognize lifetime access, such as product ID, purchase token and signed purchase receipt.</li>
         <li><strong>Technical information handled by service providers:</strong> Google Play services and associated components may handle device information, service diagnostics and identifiers as described in their own policies and SDK disclosures.</li>
       </ul>
       <p>Most app content is kept in Gestureo's private storage on your device. Android's own device backup or restore mechanisms may also apply.</p>
@@ -57,17 +57,17 @@
       <p>Backup and restore use your Google account authorization and encrypted network connections to Google's services. The backup is stored by Google; it is <strong>not described as end-to-end encrypted</strong>. You can manage or delete the app's cloud backups from <strong>Account &amp; Backup</strong>, revoke access in your Google account, or disconnect the feature. Backups and exported files you make may remain separately from local app storage until you delete them.</p>
 
       <h2>3. Google Play purchases and free trial</h2>
-      <p>Gestureo provides an app-managed seven-day free trial and an optional one-time lifetime unlock. The trial does <strong>not</strong> automatically charge you or begin a subscription. If you choose to purchase, Google Play displays and processes the actual price and payment. Gestureo uses the resulting purchase details to verify and maintain access; it does not receive your full payment-card information.</p>
+      <p>Gestureo provides an app-managed three-day free trial and an optional one-time lifetime unlock with a US base price of $0.99 (the local price is confirmed by Google Play). The trial does <strong>not</strong> automatically charge you or begin a subscription. If you choose to purchase, Google Play displays and processes the actual price and payment. Gestureo uses the resulting purchase details to verify and maintain access; it does not receive your full payment-card information.</p>
       <p>Google retains transaction records according to its own rules, which are not erased when you clear Gestureo's local data.</p>
 
       <h2>4. Permissions and Android services</h2>
       <p>Gestureo requests access only when relevant to features you use, depending on your device and Android version. These may include:</p>
       <ul>
-        <li><strong>Accessibility service:</strong> to support gesture triggers, notch/corner controls and selected system actions. The service is configured not to retrieve window content and not to inject touch gestures.</li>
-        <li><strong>Display over other apps:</strong> to show interactive edge, notch or corner shortcut controls.</li>
-        <li><strong>Notification, Do Not Disturb, audio and system-setting controls:</strong> to perform shortcuts you select and display service status.</li>
-        <li><strong>Camera and scanner access:</strong> when you use QR, barcode or document scanning, with Google scanner components where applicable.</li>
-        <li><strong>Foreground service and startup permissions:</strong> to keep chosen gesture triggers available, subject to Android restrictions.</li>
+        <li><strong>Accessibility service:</strong> to support the notch trigger and Android system actions you choose. You enable this access in Android settings. The service is configured not to retrieve window content and not to inject touch gestures.</li>
+        <li><strong>Do Not Disturb, audio, system-setting and vibration controls:</strong> to perform supported shortcuts you select.</li>
+        <li><strong>Camera access:</strong> to support the flashlight shortcut. QR, barcode and document scanning use Google scanner components and their permission flows.</li>
+        <li><strong>Alarm and app-opening actions:</strong> to launch supported Android actions or other apps you choose.</li>
+        <li><strong>Background backup support:</strong> Android WorkManager schedules optional backups and includes network-state, wake-lock, startup and foreground-service permission declarations. Backup jobs are scheduled only when backup is enabled and app access is available, and remain subject to Android background-work restrictions.</li>
       </ul>
       <p>You can review or revoke permissions in Android settings. Some features will stop working when a required permission is disabled.</p>
 
@@ -76,7 +76,7 @@
       <ul>
         <li><strong>Google:</strong> when you enable Google sign-in or Drive backup, use Google Play Billing, or use Google-provided scanning components. Google's handling of information is governed by its <a href="https://policies.google.com/privacy">Privacy Policy</a> and relevant service terms.</li>
         <li><strong>Apps you choose:</strong> when you explicitly launch an app, open a link, select a contact or share text/files. Those apps and services control any content you choose to send to them.</li>
-        <li><strong>Android operating system services:</strong> when an authorized system shortcut, notification or backup operation is performed.</li>
+        <li><strong>Android operating system services:</strong> when an authorized system shortcut or backup operation is performed.</li>
       </ul>
       <p>Whether a particular transfer occurs depends on which optional features you use.</p>
 
@@ -90,6 +90,7 @@
         <li>Revoke permissions from Android settings.</li>
       </ul>
       <p>Removing local app data does not automatically erase Drive backups, copies you exported, Google Play transaction records or information you already shared with another app.</p>
+      <p>For step-by-step instructions, see <a href="delete-data.html">how to delete your Gestureo data</a>.</p>
 
       <h2>7. Security</h2>
       <p>Local app data is protected by Android's application storage controls. Communications with Google services use encrypted connections. No storage or transfer method is guaranteed to be completely secure, so avoid adding sensitive information to Notes or backups unless necessary.</p>
